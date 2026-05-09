@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="frontend">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sujith Ganesan</title>
+<link href="./protfolio.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- OVERLAYS -->
+<div class="scanlines"></div>
+<div class="game-grid-bg"></div>
+<div class="game-vignette"></div>
+<div class="mode-transition-overlay" id="transitionOverlay"></div>
+
+<!-- PARTICLES (game mode) -->
+<div id="particles"></div>
+
+<!-- =============================================
+   NAVIGATION
+============================================= -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="logo-dot" id="logoDot"></div>
+      <span id="logoText">Sujith Ganesan</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li class="game-only" style="display:none"><a href="#devlogs">Dev Logs</a></li>
+      <li class="game-only" style="display:none"><a href="#tools">Tools</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="mode-toggle-wrap" id="modeToggle" title="Switch mode">
+      <div class="toggle-track"><div class="toggle-thumb"></div></div>
+      <span class="toggle-label" id="toggleLabel">🎮 Game Dev</span>
+    </div>
+  </div>
+</nav>
+
+<!-- =============================================
+   HERO
+============================================= -->
+<section id="hero">
+  <div class="hero-shape"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span id="heroBadge">Available for new projects</span>
+    </div>
+    <img id="heroImg" src="./assets/me_frontend.jpg" />
+    <h1 class="hero-name glitch-wrap" id="heroName" data-text="Sujith Ganesan">Sujith Ganesan</h1>
+    <div class="hero-title-line" id="heroTitle">Frontend Developer</div>
+    <p class="hero-desc" id="heroDesc">
+      I build fast, accessible, and beautiful web experiences. Specializing in javascript, antigravity and figma UI systems — turning complex problems into elegant interfaces.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary" id="heroCTA1">
+        <span>↗</span> <span id="cta1Text">View My Work</span>
+      </a>
+    </div>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <div class="meta-num" id="stat1Num">3</div>
+        <div class="meta-label" id="stat1Label">Years Coding</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="meta-num" id="stat2Num">2</div>
+        <div class="meta-label" id="stat2Label">Done projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+   ABOUT
+============================================= -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual-wrap reveal">
+      <div class="about-card">
+        <div class="about-avatar" id="aboutAvatar">SG</div>
+        <div class="about-card-name" id="aboutCardName">Sujith Ganesan</div>
+        <div class="about-card-role" id="aboutCardRole">Frontend Developer</div>
+        <div class="about-card-stats">
+          <div class="about-stat-row">
+            <span class="ast-label">Location</span>
+            <span class="ast-value">Theni, India</span>
+          </div>
+          <div class="about-stat-row">
+            <span class="ast-label" id="statLabel1">Experience</span>
+            <span class="ast-value" id="statVal1">3 Years</span>
+          </div>
+          <div class="about-stat-row">
+            <span class="ast-label" id="statLabel2">Status</span>
+            <span class="ast-value" style="color:var(--badge-color)" id="statVal2">Searching for Internship</span>
+          </div>
+          <div class="about-stat-row">
+            <span class="ast-label" id="statLabel3">Specialty</span>
+            <span class="ast-value" id="statVal3">React & TypeScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-float-tag tag-open" id="floatTag">✓ Available Now</div>
+    </div>
+
+    <div class="about-text-content reveal reveal-delay-2">
+      <div class="section-label" id="aboutLabel">About Me</div>
+      <h2 class="section-title" id="aboutTitle">Crafting the web,<br>one pixel at a time.</h2>
+      <p class="about-bio" id="aboutBio">
+        Hi, I'm <strong>Sujith Ganesan</strong> Iam intersting to create good inractive frontend desgins by code & figma tool based on user requirements</p>
+      <div class="about-highlights" id="aboutHighlights">
+        <div class="highlight-item">
+          <div>
+            <div class="hi-title" id="hi1Title">Performance Obsessed</div>
+            <div class="hi-desc" id="hi1Desc">I optimize for Core Web Vitals and deliver sub-second load times.</div>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div>
+            <div class="hi-title" id="hi2Title">Design-Code Hybrid</div>
+            <div class="hi-desc" id="hi2Desc">Fluent in both Figma and VS Code. I bridge the gap between designers and engineers.</div>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div>
+            <div class="hi-title" id="hi3Title">Indie Game Developer</div>
+            <div class="hi-desc" id="hi3Desc">1 game shipped solo. Game dev keeps my problem-solving sharp and my creativity alive.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+   SKILLS
+============================================= -->
+<section id="skills">
+  <div class="reveal">
+    <div class="section-label" id="skillsLabel">Technical Skills</div>
+    <h2 class="section-title" id="skillsTitle">My Toolkit</h2>
+    <p class="section-sub" id="skillsSub">Technologies and tools I use to build good project — both on the web and in-game.</p>
+  </div>
+
+  <!-- Frontend mode: category cards -->
+  <div class="skills-categories frontend-only reveal reveal-delay-1" id="frontendSkills">
+    <div class="skill-category-card">
+      <div class="scc-header"><div class="scc-icon">Frontend</div></div>
+      <div class="skill-bars">
+        <div class="skill-bar-row">
+          <div class="sbr-header"><span class="sbr-name">HTML</span><span class="sbr-pct">60%</span></div>
+          <div class="sbr-track"><div class="sbr-fill" data-width="0.60"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="sbr-header"><span class="sbr-name">CSS/ Tailwind</span><span class="sbr-pct">60%</span></div>
+          <div class="sbr-track"><div class="sbr-fill" data-width="0.60"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="sbr-header"><span class="sbr-name">JavaScript</span><span class="sbr-pct">50%</span></div>
+          <div class="sbr-track"><div class="sbr-fill" data-width="0.50"></div></div>
+        </div><div class="skill-bar-row">
+          <div class="sbr-header"><span class="sbr-name">Figma</span><span class="sbr-pct">40%</span></div>
+          <div class="sbr-track"><div class="sbr-fill" data-width="0.40"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game mode: tag cloud grid -->
+  <div class="skills-categories game-only reveal reveal-delay-1" id="gameSkills">
+    <div class="skill-category-card">
+      <div class="scc-header"><div class="scc-icon">Game Engines</div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">Godot 4</span>
+      </div>
+    </div>
+    <div class="skill-category-card">
+      <div class="scc-header"><div class="scc-icon">Languages</div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">GDScript</span><span class="skill-tag">python-PYgame</span>
+      </div>
+    </div>
+    <div class="skill-category-card">
+      <div class="scc-header"><div class="scc-icon">Art & Audio</div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">GIMP</span><span class="skill-tag">Affinity Designer</span><span class="skill-tag">suno ai</span>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+   PROJECTS
+============================================= -->
+<section id="projects">
+  <div class="reveal">
+    <div class="section-label" id="projectsLabel">Work</div>
+    <h2 class="section-title" id="projectsTitle">Featured Projects</h2>
+    <p class="section-sub" id="projectsSub">A selection of web apps and games I've built — each one a new problem solved.</p>
+  </div>
+
+  <!-- Frontend Projects -->
+  <div class="projects-grid frontend-only reveal reveal-delay-1" id="frontendProjects">
+    <div class="project-card">
+      <div class="project-thumb">
+        <div class="pt-bg" style="background:linear-gradient(135deg,#1e3a5f 0%,#2563eb 50%,#0ea5e9 100%);"></div>
+        <div class="pt-overlay"></div>
+        <div class="pt-badge badge-live">Live</div>
+      </div>
+      <div class="project-body">
+        <div class="project-title">Pattukekuthu</div>
+        <p class="project-desc">A device storage based music player desktop application with a modern UI and seamless integration.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://ganesansujith.github.io/PattuKekuthu/" class="plink plink-demo">↗ Live Demo</a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- Game Projects (game mode) -->
+  <div class="projects-grid game-only reveal reveal-delay-1" id="gameProjects">
+    <div class="project-card">
+      <div class="project-thumb">
+        <div class="pt-bg" style="background:linear-gradient(135deg,#000510 0%,#001a33 40%,#003366 100%);"></div>
+        <div class="pt-overlay"></div>
+      </div>
+      <div class="project-body">
+        <div class="project-title">YAMA</div>
+        <p class="project-desc">This game is based on a real time car speed accident simulation.</p>
+        <div class="project-tags">
+          <span class="project-tag">PYgame</span>
+          <a href="" class="plink plink-demo">↗ Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+   TOOLS (game mode only)
+============================================= -->
+<section id="tools" class="game-only">
+  <div class="reveal">
+    <div class="section-label">Arsenal</div>
+    <h2 class="section-title">Tools I Use</h2>
+    <p class="section-sub">The software, hardware, and resources that power my indie game development workflow.</p>
+  </div>
+  <div class="tools-grid reveal reveal-delay-1">
+    <div class="tool-card"><div class="tool-icon">👁️</div><div class="tool-name">Godot 4</div><div class="tool-cat">Engine</div></div>
+    <div class="tool-card"><div class="tool-icon">🐙</div><div class="tool-name">GitHub</div><div class="tool-cat">Version Control</div></div>
+    <div class="tool-card"><div class="tool-icon">🔷</div><div class="tool-name">VS Code</div><div class="tool-cat">Editor</div></div>
+    <div class="tool-card"><div class="tool-icon">📋</div><div class="tool-name">Notion</div><div class="tool-cat">Planning</div></div>
+    <div class="tool-card"><div class="tool-icon">🖼️</div><div class="tool-name">affinity Designer,GIMP</div><div class="tool-cat">Art</div></div>
+    <div class="tool-card"><div class="tool-icon">🤖</div><div class="tool-name">Antigravity</div><div class="tool-cat">Brainstorm</div></div>
+  </div>
+</section>
+
+
+<!-- =============================================
+   FOOTER
+============================================= -->
+<footer>
+  <div class="footer-copy">© 2024 Sujith Ganesan — Built with <span class="footer-heart">♥</span> and too much coffee</div>
+</footer>
+<script src="./portfolio.js"></script>
+</body>
+</html>
